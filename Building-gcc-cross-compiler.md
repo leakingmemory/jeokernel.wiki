@@ -10,5 +10,7 @@ make
 make install
 cd ..
 tar xzvf gcc-10.3.0.tar.gz
-...
+cd gcc-10.3.0
 </pre>
+
+Now we need to configure gcc without red-zone.
