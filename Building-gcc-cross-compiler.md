@@ -1,5 +1,5 @@
 
-Obtain foreaxample binutils-2.36.1.tar.bz2 and gcc-10.3.0.tar.gz
+Obtain foreaxample binutils-2.36.1.tar.bz2 and gcc-10.3.0.tar.gz and https://github.com/leakingmemory/jeokernel/blob/master/gcc-no-redsone.patch
 
 <pre>
 tar xjvf binutils-2.36.1.tar.bz2
